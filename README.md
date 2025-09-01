@@ -114,9 +114,9 @@ npm install --production
 ```bash
 # Create MySQL user and database
 mysql -u root -p
-CREATE DATABASE coinkriazy_casino CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-CREATE USER 'coinkriazy_user'@'%' IDENTIFIED BY 'YourSecurePassword';
-GRANT ALL PRIVILEGES ON coinkriazy_casino.* TO 'coinkriazy_user'@'%';
+CREATE DATABASE coinkrazy_casino CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER 'coinkrazy_user'@'%' IDENTIFIED BY 'YourSecurePassword';
+GRANT ALL PRIVILEGES ON coinkrazy_casino.* TO 'coinkrazy_user'@'%';
 FLUSH PRIVILEGES;
 EXIT;
 
@@ -157,19 +157,19 @@ The platform includes comprehensive database schema with:
 ### Admin Account
 
 - **Username:** admin
-- **Email:** admin@coinkriazy.com
+- **Email:** admin@coinkrazy.com
 - **Password:** Use password reset or check database
 
 ### Staff Account
 
 - **Username:** staff1
-- **Email:** staff@coinkriazy.com
+- **Email:** staff@coinkrazy.com
 - **Password:** Use password reset or check database
 
 ### Demo Players
 
 - 6 demo player accounts with realistic gaming history
-- Usernames: player1-player6@coinkriazy.com
+- Usernames: player1-player6@coinkrazy.com
 
 ## 🎮 Game Features
 
